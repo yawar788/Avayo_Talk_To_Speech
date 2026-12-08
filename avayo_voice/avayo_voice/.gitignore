@@ -1,0 +1,11 @@
+
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.avayo_venv/
+avayo_venv/
+build/
+install/
+log/
+*.wav
